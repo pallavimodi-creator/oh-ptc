@@ -265,6 +265,28 @@ export const NOVEMBER_2026_SESSIONS: Session[] = [
   { id: 'nv20', date: '2026-11-30', name: 'Penguin Waddles', type: 'movement' },
 ];
 
+export const DECEMBER_2026_SESSIONS: Session[] = [
+  { id: 'dc1', date: '2026-12-01', name: 'Paw Patrol', type: 'art' },
+  { id: 'dc2', date: '2026-12-02', name: 'Cleaning Drive', type: 'sensory' },
+  { id: 'dc3', date: '2026-12-03', name: 'Little Bird Songs', type: 'music' },
+  { id: 'dc4', date: '2026-12-05', name: 'Little Wheels Rolling', type: 'movement' },
+  { id: 'dc5', date: '2026-12-07', name: 'Stars & Moon', type: 'art' },
+  { id: 'dc6', date: '2026-12-08', name: 'Taco Kitchen', type: 'sensory' },
+  { id: 'dc7', date: '2026-12-09', name: 'The Tiger Who Came to Tea', type: 'music' },
+  { id: 'dc8', date: '2026-12-10', name: 'Push It Pull It', type: 'movement' },
+  { id: 'dc9', date: '2026-12-12', name: 'Black & White Art Playdate', type: 'art' },
+  { id: 'dc10', date: '2026-12-14', name: 'Bubble Pop Up', type: 'sensory' },
+  { id: 'dc11', date: '2026-12-15', name: 'Jungle Beats', type: 'music' },
+  { id: 'dc12', date: '2026-12-16', name: 'Traffic Light Movers', type: 'movement' },
+  { id: 'dc13', date: '2026-12-17', name: 'Frost & Shine', type: 'art' },
+  { id: 'dc14', date: '2026-12-19', name: 'Kitchen Sensory Playdate', type: 'sensory' },
+  { id: 'dc15', date: '2026-12-21', name: 'Farm Sounds & Stories Playdate', type: 'music' },
+  { id: 'dc16', date: '2026-12-22', name: 'Fly High', type: 'movement' },
+  { id: 'dc17', date: '2026-12-23', name: 'Nature Press', type: 'art' },
+  { id: 'dc18', date: '2026-12-24', name: 'Christmas Session', type: 'special', big: true },
+  { id: 'dc19', date: '2026-12-25', name: 'Christmas Session', type: 'special', big: true },
+];
+
 // ─────────────────────────────────────────────────────────────────────────
 // Adding a month? Add its *_SESSIONS array, register it in BOTH maps below,
 // and append it to BASELINE_MONTHS in sessions.integrity.test.ts.
@@ -283,6 +305,7 @@ export const ALL_SESSIONS: Record<string, Session[]> = {
   'September 2026': SEPTEMBER_2026_SESSIONS,
   'October 2026': OCTOBER_2026_SESSIONS,
   'November 2026': NOVEMBER_2026_SESSIONS,
+  'December 2026': DECEMBER_2026_SESSIONS,
 };
 
 export const AVAILABLE_MONTHS = [
@@ -296,6 +319,7 @@ export const AVAILABLE_MONTHS = [
   'September 2026',
   'October 2026',
   'November 2026',
+  'December 2026',
 ];
 
 export interface SessionActivity {
@@ -4319,6 +4343,19 @@ export const SESSION_PLANS: Record<string, SessionPlan> = {
     materials: ['Low wooden ramps or sturdy cardboard inclines', 'Large wooden wheels or thick, sturdy cardboard discs', 'Red, yellow, and green bean bags (or soft balls)', 'Red, yellow, and green hula hoops or large baskets', 'Wide floor tape in red, yellow, and green', 'Small, chunky toy vehicles', 'Yoga mats', 'A lively, upbeat song and speaker', 'One large red cardboard circle and one large green cardboard circle (paddles)']
   }
 };
+
+// ─────────────────────────────────────────────────────────────────────────
+// December 2026 — these calendar names are past-month sessions re-titled by
+// the operator. Alias each new name to the existing plan so the session opens
+// to the real plan (operator-confirmed mappings). Images are looked up by the
+// session's own name (Supabase), so admin uploads still key off the Dec name.
+// ─────────────────────────────────────────────────────────────────────────
+SESSION_PLANS['Taco Kitchen'] = SESSION_PLANS['Taco Party Playdate'];
+SESSION_PLANS['Kitchen Sensory Playdate'] = SESSION_PLANS['Messy Kitchen'];
+SESSION_PLANS['Farm Sounds & Stories Playdate'] = SESSION_PLANS['Barnyard Beats'];
+SESSION_PLANS['Little Wheels Rolling'] = SESSION_PLANS['Busy City Runners'];
+SESSION_PLANS['Push It Pull It'] = SESSION_PLANS['Follow the Tracks'];
+SESSION_PLANS['Black & White Art Playdate'] = SESSION_PLANS['Dust & Swirl'];
 
 export interface CentreTimings {
   name: string;

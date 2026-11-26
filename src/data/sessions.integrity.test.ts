@@ -28,6 +28,7 @@ const BASELINE_MONTHS = [
   "September 2026",
   "October 2026",
   "November 2026",
+  "December 2026",
 ] as const;
 
 /**
@@ -39,6 +40,9 @@ const PENDING_PLANS = new Set<string>([
   "Ganesh Chaturthi Special", // plan not ready yet
   "Push it Pull It", // May session — never had a plan in either source copy
   "Rip & Stick", // May session — never had a plan in either source copy
+  // December 2026 — Christmas plan source not yet provided by operator.
+  // (The other Dec names are aliased to past-month plans in sessions.ts.)
+  "Christmas Session",
 ]);
 
 // Minimum sessions a month must have — catches an array that got emptied.
