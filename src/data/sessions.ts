@@ -269,7 +269,7 @@ export const DECEMBER_2026_SESSIONS: Session[] = [
   { id: 'dc1', date: '2026-12-01', name: 'Paw Patrol', type: 'art' },
   { id: 'dc2', date: '2026-12-02', name: 'Cleaning Drive', type: 'sensory' },
   { id: 'dc3', date: '2026-12-03', name: 'Little Bird Songs', type: 'music' },
-  { id: 'dc4', date: '2026-12-05', name: 'Busy City Runners', type: 'movement' },
+  { id: 'dc4', date: '2026-12-05', name: 'Little Wheels Rolling', type: 'movement' },
   { id: 'dc5', date: '2026-12-07', name: 'Stars & Moon', type: 'art' },
   { id: 'dc6', date: '2026-12-08', name: 'Taco Party Playdate', type: 'sensory' },
   { id: 'dc7', date: '2026-12-09', name: 'The Tiger Who Came to Tea', type: 'music' },
@@ -4024,6 +4024,63 @@ export const SESSION_PLANS: Record<string, SessionPlan> = {
       }
     ],
     materials: ['Non-toxic bubble solution', 'Bubble wands and whisks', 'Shallow trays', 'Coloured bubble foam', 'Scoops, cups, and spoons', 'Bubble wrap', 'Straws (with safety holes)', 'White paper sheets', 'Opaque cups', 'Small toys and pom-poms', 'Aprons and towels']
+  },
+  'Little Wheels Rolling': {
+    overview: 'A rolling, wheel-filled movement session where children discover how wheels turn, carts push and pull, and cars drive and stop. Children explore gross motor movement, push-pull strength, spatial awareness, and hand-eye coordination through hands-on play with ramps, carts, and little cars.',
+    freePlay: {
+      purpose: 'To gently invite children into the "wheels" world by rolling wheels down ramps and discovering how round things roll, speed up, and can be chased and caught before structured activities begin.',
+      setup: [
+        'Set up one or two low, sturdy ramps (slant boards or propped cushions) on an open floor',
+        'Place a basket of large wooden wheels, round discs, and sturdy balls at the top of each ramp',
+        'Keep a clear catching space at the bottom of each ramp'
+      ],
+      teacherModels: 'The teacher places a wooden wheel at the top of the ramp, lets it roll down, pauses, and reaches to catch it at the bottom. Parents first watch, then copy the action once, and then pause to let the child roll and catch.',
+      whatToSay: ['Roll.', 'Fast.', 'Down it goes.', 'Catch!']
+    },
+    activities: [
+      {
+        name: 'Wheel Magic',
+        description: 'Children push and pull little carts, wagons, and rolling vehicles across the floor, loading and unloading soft blocks as they go.',
+        setup: [
+          'Toddler-safe pull-along wagons, carts, or sturdy rolling vehicles, one per child where possible',
+          'A basket of soft blocks or small soft toys to load, carry, and "park"'
+        ],
+        whatToSay: ['Push.', 'Pull.', 'Go.', 'Park.', 'One... two... three.'],
+        goal: 'Explore push-pull movement and spatial awareness'
+      },
+      {
+        name: 'Reaching in Your Car',
+        description: 'Children follow taped roads, pushing soft-block cars and pretending to steer them with hula hoop wheels.',
+        setup: [
+          'Wide painter\'s tape laid out in intersecting straight "roads" on the floor',
+          'Provide large soft foam blocks (to push as cars) and small hula hoops (to hold as steering wheels)'
+        ],
+        whatToSay: ['Push.', 'Steer.', 'Drive.', 'Stop.'],
+        goal: 'Move the whole body and navigate spatial pathways'
+      },
+      {
+        name: 'Taped Road Shapes',
+        description: 'Children push small toy vehicles along roads made of red, yellow, and green tape shapes, following the lines and stopping at the colours.',
+        setup: [
+          'Painter\'s tape in red, yellow, and green stuck to the floor as simple roads and shapes',
+          'A basket of small, toddler-safe toy cars and vehicles'
+        ],
+        whatToSay: ['Walk.', 'Stay on the line.', 'Drive.', 'Vroom.'],
+        goal: 'Develop hand-eye coordination and follow simple pathways'
+      },
+      {
+        name: 'Wheels on the Bus Music Journey',
+        description: 'Children wave ribbon wands and chase floating bubbles while moving to "The Wheels on the Bus", rolling their arms round and round and stopping on cue.',
+        setup: [
+          'An open floor space with soft ribbon wands for each child',
+          'A bubble machine or bubble wands for an adult to blow bubbles',
+          'A speaker or voice for "The Wheels on the Bus", and a small toy bus if available'
+        ],
+        whatToSay: ['Go.', 'Stop.', 'Turn.', 'Round and round.', 'Wait.'],
+        goal: 'Move to rhythm and practise start-stop body control'
+      }
+    ],
+    materials: ['One or two low ramps or slant boards', 'Large wooden wheels, round discs, and sturdy balls', 'Toddler-safe pull-along wagons, carts, or rolling vehicles', 'Soft blocks and small soft toys', 'Wide painter\'s tape (incl. red, yellow, green)', 'Large soft foam blocks', 'Small hula hoops', 'Small toddler-safe toy cars and vehicles', 'Soft ribbon wands', 'Bubble machine or bubble wands', '"The Wheels on the Bus" music and an optional toy bus']
   },
   'Busy City Runners': {
     overview: 'A busy city movement zone where children pack, drive, ride, and fly through playful road, rail, and air adventures. Children explore spatial awareness, gross motor transport, heavy work, and hand-eye coordination through hands-on physical play.',

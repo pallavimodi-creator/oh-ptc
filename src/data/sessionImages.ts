@@ -9,6 +9,10 @@ export interface LocalImageSet {
 }
 
 export const LOCAL_SESSION_IMAGES: Record<string, LocalImageSet> = {
+  "Little Wheels Rolling": {
+    "slug": "little-wheels-rolling",
+    "keys": ["freeplay", "activity1", "activity2", "activity3", "activity4"]
+  },
   "Cleaning Drive": {
     "slug": "cleaning-drive",
     "keys": ["freeplay", "activity1", "activity2", "activity3", "activity4"]
