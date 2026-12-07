@@ -6,14 +6,13 @@ import {
   CalendarPlus,
   GraduationCap,
   BookOpen,
-  LogOut,
 } from 'lucide-react';
 import { useAuth } from '@/contexts/AuthContext';
 import { cn } from '@/lib/utils';
 
 export function BottomNav() {
   const location = useLocation();
-  const { isAdmin, isScheduler, isTrainer, signOut } = useAuth();
+  const { isAdmin, isScheduler, isTrainer } = useAuth();
 
   // Teachers (role 'centre') see only calendar + onboarding.
   // Trainers see calendar + onboarding + trainer.
@@ -62,14 +61,6 @@ export function BottomNav() {
             </RouterNavLink>
           );
         })}
-        <button
-          onClick={signOut}
-          aria-label="sign out"
-          className="flex flex-col items-center gap-0.5 px-2 py-2.5 text-center text-ink-muted transition hover:text-brand-orange"
-        >
-          <LogOut className="h-5 w-5" strokeWidth={2} />
-          <span className="text-[10px] font-bold leading-tight">sign out</span>
-        </button>
       </div>
     </nav>
   );

@@ -217,8 +217,10 @@ export default function SessionPlan() {
 
       {/* Content */}
       <main className="mx-auto max-w-content space-y-6 px-4 py-6">
-        {/* Session Acknowledgment */}
-        <SessionAcknowledgment sessionId={session.id} sessionName={session.name} />
+        {/* Session Acknowledgment — staff-only; hidden on the public view */}
+        {profile && (
+          <SessionAcknowledgment sessionId={session.id} sessionName={session.name} />
+        )}
 
         {/* Note */}
         <div className="rounded-card border border-ink/10 bg-bg-subtle/60 px-3.5 py-2.5">

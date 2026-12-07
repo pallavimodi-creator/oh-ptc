@@ -1,23 +1,14 @@
-import { Outlet, Navigate } from 'react-router-dom';
-import { useAuth } from '@/contexts/AuthContext';
+import { Outlet } from 'react-router-dom';
 import { BottomNav } from './BottomNav';
-import { Loader2 } from 'lucide-react';
 
+/**
+ * Public layout — the parent–toddler club calendar and session plans are
+ * open to everyone, no sign-in required. (The login/roles backend was
+ * retired; session content is bundled in the app, so no auth gate is
+ * needed to read it. Admin/scheduler/trainer tools remain in the code but
+ * are no longer surfaced in the public nav.)
+ */
 export function AppLayout() {
-  const { user, loading, profile } = useAuth();
-
-  if (loading) {
-    return (
-      <div className="min-h-screen flex items-center justify-center">
-        <Loader2 className="w-8 h-8 animate-spin text-primary" />
-      </div>
-    );
-  }
-
-  if (!user || !profile) {
-    return <Navigate to="/login" replace />;
-  }
-
   return (
     <div className="min-h-screen pb-20">
       <Outlet />
