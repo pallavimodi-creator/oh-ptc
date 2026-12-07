@@ -5,7 +5,6 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { AuthProvider } from "./contexts/AuthContext";
 import { AppLayout } from "./components/AppLayout";
-import Login from "./pages/Login";
 import Calendar from "./pages/Calendar";
 import SessionPlan from "./pages/SessionPlan";
 import ExperienceBook from "./pages/ExperienceBook";
@@ -25,7 +24,8 @@ const App = () => (
       <BrowserRouter>
         <AuthProvider>
           <Routes>
-            <Route path="/login" element={<Login />} />
+            {/* Login retired — the site is public. Old /login links land on the calendar. */}
+            <Route path="/login" element={<Navigate to="/calendar" replace />} />
             <Route element={<AppLayout />}>
               <Route path="/calendar" element={<Calendar />} />
               <Route path="/session/:id" element={<SessionPlan />} />
